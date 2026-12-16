@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaurav Kumar | BCA & MCA Full-Stack Software Engineer</title>
+  <link rel="icon" type="image/png" href="gk-logo.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#060913] text-slate-100 antialiased selection:bg-cyan-500 selection:text-slate-950">
+
+  <!-- TOP LIVE SYSTEM BAR -->
+  <div class="bg-slate-950/90 border-b border-slate-800/80 text-xs py-2 px-4 sticky top-0 z-50 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+          LIVE NODE SERVER: ACTIVE
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400">Latency: <strong id="top-latency" class="text-cyan-400">18 ms</strong></span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline text-slate-400">Live Visitors: <strong id="top-visitors" class="text-indigo-400">1,428</strong></span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="text-slate-300 font-mono" id="live-ist-clock">Loading IST Time...</span>
+        <a href="#contact" class="text-cyan-400 hover:text-cyan-300 font-semibold underline underline-offset-4">Hire Gaurav</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVBAR WITH CUSTOM GK MONOGRAM LOGO -->
+  <header class="border-b border-slate-800/70 bg-[#060913]/85 backdrop-blur-xl sticky top-8 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- GK Logo -->
+      <a href="#home" class="flex items-center gap-3.5 group">
+        <div class="gk-logo-glow relative w-14 h-14 rounded-xl overflow-hidden flex items-center justify-center shadow-lg shadow-cyan-500/20">
+          <img src="gk-logo.png" alt="Gaurav Kumar Logo" class="w-full h-full object-contain" />
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#home" class="hover:text-cyan-400 transition">Home</a>
+        <a href="#live-telemetry" class="hover:text-cyan-400 transition">Live Data</a>
+        <a href="#about" class="hover:text-cyan-400 transition">About & Degrees</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">Tech Stack</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#experience" class="hover:text-cyan-400 transition">Timeline</a>
+        <a href="#services" class="hover:text-cyan-400 transition">Services</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Contact</a>
+      </nav>
+
+      <!-- CTA Button & Theme Toggle -->
+      <div class="flex items-center gap-3">
+        <button id="theme-toggle-btn" aria-label="Toggle Light or Dark Mode" title="Switch Light / Dark Mode" class="p-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-amber-400 transition flex items-center justify-center">
+          <i id="theme-toggle-icon" class="fa-solid fa-sun text-base"></i>
+        </button>
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/25 transition">
+          <i class="fa-solid fa-paper-plane"></i> Message Gmail
+        </a>
+        <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300">
+          <i class="fa-solid fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slate-950 border-t border-slate-800 px-6 py-4 space-y-3 text-sm">
+      <a href="#home" class="block py-1 text-slate-300 hover:text-cyan-400">Home</a>
+      <a href="#live-telemetry" class="block py-1 text-slate-300 hover:text-cyan-400">Live Data Dashboard</a>
+      <a href="#about" class="block py-1 text-slate-300 hover:text-cyan-400">About (BCA & MCA)</a>
+      <a href="#skills" class="block py-1 text-slate-300 hover:text-cyan-400">Full-Stack Skills</a>
+      <a href="#projects" class="block py-1 text-slate-300 hover:text-cyan-400">Enterprise Projects</a>
+      <a href="#experience" class="block py-1 text-slate-300 hover:text-cyan-400">Education & Experience</a>
+      <a href="#services" class="block py-1 text-slate-300 hover:text-cyan-400">Services</a>
+      <a href="#contact" class="block py-1 text-cyan-400 font-semibold">Contact & Direct Gmail</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-grid-bg relative overflow-hidden pt-16 pb-24 lg:pt-24 lg:pb-32 border-b border-slate-800/70">
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-32 -right-24 w-96 h-96 bg-indigo-600/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-semibold tracking-wide">
+            <i class="fa-solid fa-graduation-cap"></i>
+             • FULL-STACK DEVELOPER
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.12] min-h-[155px] sm:min-h-[185px] lg:min-h-[225px]">
+            Hi, <span id="hero-typing-text">I’m <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">Gaurav Kumar</span>.<br />I Engineer Scalable Web & Cloud Systems.</span><span class="hero-typing-cursor" aria-hidden="true">|</span>
+          </h1>
+
+          <p class="text-slate-300 text-lg leading-relaxed max-w-2xl">
+            Backed by strong academic foundations in <strong>Bachelor of Computer Applications (BCA)</strong> and <strong>Master of Computer Applications (MCA)</strong>, I build high-performance full-stack applications, real-time analytics engines, REST/GraphQL APIs, and automated cloud workflows.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#contact" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-extrabold text-sm shadow-xl shadow-cyan-500/20 transition flex items-center gap-2">
+              <i class="fa-solid fa-envelope-open-text"></i> Send Direct Gmail Message
+            </a>
+            <a href="#live-telemetry" class="px-7 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-bold text-sm transition flex items-center gap-2">
+              <i class="fa-solid fa-chart-line text-cyan-400"></i> Explore Live Data
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive GK Developer Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-3xl p-7 border border-cyan-500/25 shadow-2xl relative">
+            <div class="flex items-center justify-between pb-5 border-b border-slate-800">
+              <div class="flex items-center gap-3">
+                <div class="w-14 h-14 rounded-2xl overflow-hidden flex items-center justify-center bg-slate-950/60 border border-cyan-500/30 p-1">
+                  <img src="gk-logo.png" alt="Gaurav Kumar Logo" class="w-full h-full object-contain" />
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-white">Gaurav Kumar</h3>
+                  <p class="text-xs text-cyan-400 font-medium"> • Full-Stack Architect</p>
+                </div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold">
+                Available for Hire
+              </span>
+            </div>
+
+            <div class="py-5 space-y-3.5 font-mono text-xs">
+              <div class="flex justify-between items-center bg-slate-950/70 p-3 rounded-xl border border-slate-800/80">
+                <span class="text-slate-400">Qualifications:</span>
+                <span class="text-cyan-300 font-bold">BCA + MCA (First Class)</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-950/70 p-3 rounded-xl border border-slate-800/80">
+                <span class="text-slate-400">Core Stack:</span>
+                <span class="text-indigo-300 font-bold">MERN / Next.js / Node / SQL</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-950/70 p-3 rounded-xl border border-slate-800/80">
+                <span class="text-slate-400">Live Server Uptime:</span>
+                <span id="card-uptime" class="text-emerald-400 font-bold">00h 00m 12s</span>
+              </div>
+              <div class="flex justify-between items-center bg-slate-950/70 p-3 rounded-xl border border-slate-800/80">
+                <span class="text-slate-400">Direct Mail Relay:</span>
+                <span class="text-amber-300 font-bold">SMTP + Gmail Instant</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 pt-2 text-center">
+              <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-black text-white">25+</div>
+                <div class="text-[11px] text-slate-400">Live Projects</div>
+              </div>
+              <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-black text-cyan-400">99.9%</div>
+                <div class="text-[11px] text-slate-400">API Uptime</div>
+              </div>
+              <div class="bg-slate-900/90 p-3 rounded-2xl border border-slate-800">
+                <div class="text-2xl font-black text-indigo-400">100%</div>
+                <div class="text-[11px] text-slate-400">Client Focus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE DATA & REAL-TIME TELEMETRY SECTION -->
+  <section id="live-telemetry" class="py-20 bg-slate-950/50 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">Real-Time Data Stream</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Live Telemetry & System Monitor</h2>
+          <p class="text-slate-400 mt-2 max-w-2xl">
+            Live metrics updating every 2 seconds directly from the Express Node.js backend (`/api/telemetry`) with real-time throughput bars and event logs.
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-mono text-emerald-400">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          STREAMING LIVE DATA (2000ms INTERVAL)
+        </div>
+      </div>
+
+      <!-- 4 Live Metric Cards -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+        <div class="glass-card rounded-2xl p-6">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-semibold uppercase">
+            <span>Active Visitors</span>
+            <i class="fa-solid fa-users text-cyan-400 text-base"></i>
+          </div>
+          <div id="metric-visitors" class="text-3xl font-black text-white mt-3">1,428</div>
+          <div class="text-xs text-emerald-400 mt-2 flex items-center gap-1">
+            <i class="fa-solid fa-arrow-trend-up"></i> +14.8% real-time traffic
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-semibold uppercase">
+            <span>API Response Latency</span>
+            <i class="fa-solid fa-bolt text-amber-400 text-base"></i>
+          </div>
+          <div id="metric-latency" class="text-3xl font-black text-cyan-400 mt-3">18 ms</div>
+          <div class="text-xs text-slate-400 mt-2">Node.js + Express Cluster</div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-semibold uppercase">
+            <span>Server CPU / Memory</span>
+            <i class="fa-solid fa-microchip text-indigo-400 text-base"></i>
+          </div>
+          <div id="metric-cpu" class="text-3xl font-black text-indigo-400 mt-3">22.4%</div>
+          <div id="metric-memory" class="text-xs text-slate-400 mt-2">RAM Usage: 54.2 MB</div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-6">
+          <div class="flex items-center justify-between text-slate-400 text-xs font-semibold uppercase">
+            <span>Gmail Inquiries Logged</span>
+            <i class="fa-solid fa-envelope-circle-check text-emerald-400 text-base"></i>
+          </div>
+          <div id="metric-messages" class="text-3xl font-black text-emerald-400 mt-3">0</div>
+          <div class="text-xs text-slate-400 mt-2">Ready for instant mail delivery</div>
+        </div>
+      </div>
+
+      <!-- Live Traffic Chart + Live Activity Log -->
+      <div class="grid lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 glass-card rounded-2xl p-6">
+          <div class="flex items-center justify-between mb-6">
+            <h3 class="font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-chart-column text-cyan-400"></i> Live Request Throughput (Req/Sec)
+            </h3>
+            <span class="text-xs font-mono text-slate-400">Auto-updating graph</span>
+          </div>
+          <div id="live-bars-container" class="h-48 flex items-end gap-2 pt-4 px-2 border-b border-slate-800">
+            <!-- JS injects live animated bars -->
+          </div>
+          <div class="flex justify-between text-[11px] font-mono text-slate-500 mt-2">
+            <span>-24s</span>
+            <span>-18s</span>
+            <span>-12s</span>
+            <span>-6s</span>
+            <span class="text-cyan-400 font-bold">NOW (LIVE)</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 glass-card rounded-2xl p-6 flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-terminal text-emerald-400"></i> Live System Event Feed
+            </h3>
+            <span class="text-[11px] px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 font-mono">tail -f</span>
+          </div>
+          <div id="live-terminal-logs" class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 font-mono text-xs space-y-2.5 h-52 overflow-y-auto text-slate-300">
+            <div class="text-cyan-400">[INIT] Gaurav Kumar Full-Stack Engine initialized...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT & ACADEMIC CREDENTIALS (BCA & MCA) -->
+  <section id="about" class="py-20 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">About Gaurav Kumar</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
+            Strong Computer Science Foundation with <span class="text-cyan-400">BCA & MCA</span>
+          </h2>
+          <p class="text-slate-300 leading-relaxed">
+            I am <strong>Gaurav Kumar</strong>, a passionate Full-Stack Software Engineer who completed both <strong>Bachelor of Computer Applications (BCA)</strong> and <strong>Master of Computer Applications (MCA)</strong>. My academic journey equipped me with deep expertise in Data Structures, Algorithms, Database Management Systems (DBMS), Operating Systems, Computer Networks, and Enterprise Software Engineering.
+          </p>
+          <p class="text-slate-400 leading-relaxed">
+            Today, I combine those core computer science fundamentals with modern full-stack frameworks to build reliable, secure, and user-centric web platforms for startups, businesses, and enterprise clients.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="glass-card p-5 rounded-2xl border-l-4 border-l-cyan-400">
+              <div class="text-xs font-bold text-cyan-400 uppercase">Postgraduate Degree</div>
+              <h4 class="text-lg font-extrabold text-white mt-1">MCA (Master of Computer Applications)</h4>
+              <p class="text-xs text-slate-400 mt-1">Advanced Software Architecture, Cloud Computing, AI/ML Fundamentals & Full-Stack Web Engineering.</p>
+            </div>
+            <div class="glass-card p-5 rounded-2xl border-l-4 border-l-indigo-500">
+              <div class="text-xs font-bold text-indigo-400 uppercase">Undergraduate Degree</div>
+              <h4 class="text-lg font-extrabold text-white mt-1">BCA (Bachelor of Computer Applications)</h4>
+              <p class="text-xs text-slate-400 mt-1">C, C++, Java, Python, Relational Databases, Web Technologies & Object-Oriented Programming.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-6">
+          <div class="glass-card rounded-3xl p-8">
+            <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-2.5">
+              <i class="fa-solid fa-id-card text-cyan-400"></i> Official Profile & Direct Contact Details
+            </h3>
+            <div class="space-y-4 text-sm">
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3 border-b border-slate-800">
+                <span class="text-slate-400">Full Name:</span>
+                <span class="font-bold text-white">Gaurav Kumar</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3 border-b border-slate-800">
+                <span class="text-slate-400">Brand Monogram:</span>
+                <span class="font-bold text-cyan-400">GK (Gaurav Kumar)</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3 border-b border-slate-800">
+                <span class="text-slate-400">Qualifications:</span>
+                <span class="font-bold text-white">BCA & MCA</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3 border-b border-slate-800">
+                <span class="text-slate-400">Primary Gmail:</span>
+                <a id="about-email-val" href="mailto:gauravk07411@gmail.com" class="font-bold text-cyan-300 hover:underline">gauravk07411@gmail.com</a>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3 border-b border-slate-800">
+                <span class="text-slate-400">Contact Number:</span>
+                <a id="about-phone-val" href="tel:+919568470794" class="font-bold text-emerald-400 hover:underline">+91 9568470794</a>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3 border-b border-slate-800">
+                <span class="text-slate-400">Social Profiles:</span>
+                <span class="font-bold text-slate-200 flex items-center gap-3">
+                  <a href="https://www.linkedin.com/in/gaurav-kumar-944877282" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">LinkedIn</a> •
+                  <a href="https://github.com/gaurav7411" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">GitHub</a> •
+                  <a href="https://www.instagram.com/gaurav__7411" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:underline">Instagram</a>
+                </span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:justify-between py-3">
+                <span class="text-slate-400">Location & Availability:</span>
+                <span class="font-bold text-white">India • Remote & On-Site</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS MATRIX -->
+  <section id="skills" class="py-20 bg-slate-950/50 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">Full-Stack Arsenal</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Technologies & Engineering Expertise</h2>
+        <p class="text-slate-400 mt-3">End-to-end capabilities from responsive frontend interfaces to scalable Node.js microservices and relational/NoSQL databases.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Frontend Engineering</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li>• React.js & Next.js (App Router)</li>
+            <li>• TypeScript & Modern ES6+ JS</li>
+            <li>• Tailwind CSS, HTML5, CSS3</li>
+            <li>• Redux Toolkit & Real-Time UI</li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-blue-500/15 text-blue-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-server"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Backend & APIs</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li>• Node.js & Express.js</li>
+            <li>• RESTful APIs & WebSockets</li>
+            <li>• JWT Auth, OAuth2 & Security</li>
+            <li>• Nodemailer & SMTP Automation</li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">Databases & Storage</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li>• MongoDB & Mongoose ODM</li>
+            <li>• PostgreSQL & MySQL</li>
+            <li>• Redis Caching & Indexing</li>
+            <li>• Firebase & Cloud Storage</li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-6 rounded-2xl">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-3">DevOps & Core CS</h3>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li>• Git, GitHub Actions & CI/CD</li>
+            <li>• Docker & Linux Server Admin</li>
+            <li>• AWS EC2 / Vercel / Render</li>
+            <li>• DSA, OOP, Java & Python</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED FULL-STACK PROJECTS -->
+  <section id="projects" class="py-20 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+        <div>
+          <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">Portfolio Showcase</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Production Full-Stack Projects</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="project-filters">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl bg-cyan-500 text-slate-950 font-bold text-xs">All Projects</button>
+          <button data-filter="fullstack" class="filter-btn px-4 py-2 rounded-xl bg-slate-900 text-slate-300 border border-slate-800 font-semibold text-xs hover:border-cyan-400">Full-Stack Web</button>
+          <button data-filter="realtime" class="filter-btn px-4 py-2 rounded-xl bg-slate-900 text-slate-300 border border-slate-800 font-semibold text-xs hover:border-cyan-400">Live Data & SaaS</button>
+          <button data-filter="enterprise" class="filter-btn px-4 py-2 rounded-xl bg-slate-900 text-slate-300 border border-slate-800 font-semibold text-xs hover:border-cyan-400">Enterprise ERP</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col" data-category="realtime fullstack">
+          <div class="h-44 bg-gradient-to-br from-cyan-900/60 via-slate-900 to-indigo-950 p-6 flex flex-col justify-between border-b border-slate-800">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold">Live SaaS Analytics</span>
+              <i class="fa-solid fa-chart-line text-2xl text-cyan-400"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-white">PulseStream Real-Time Telemetry</h3>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <p class="text-sm text-slate-300 leading-relaxed">
+              High-frequency server monitoring & live business intelligence dashboard streaming 10,000+ events/sec via WebSockets, Node.js, and Redis.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-cyan-300">
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">React</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Node.js</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">WebSockets</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col" data-category="enterprise fullstack">
+          <div class="h-44 bg-gradient-to-br from-blue-900/60 via-slate-900 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 text-xs font-bold">MCA Capstone ERP</span>
+              <i class="fa-solid fa-building-columns text-2xl text-blue-400"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-white">EduCore University & Campus ERP</h3>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Complete academic portal managing student attendance, automated exam grading, fee receipts, and role-based faculty dashboards.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-blue-300">
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Next.js</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">PostgreSQL</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Express</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">JWT Auth</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col" data-category="fullstack">
+          <div class="h-44 bg-gradient-to-br from-indigo-900/60 via-slate-900 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-300 text-xs font-bold">E-Commerce & UPI</span>
+              <i class="fa-solid fa-bag-shopping text-2xl text-indigo-400"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-white">ShopSphere Multi-Vendor Commerce</h3>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Full-featured online store with live inventory sync, Razorpay/UPI payment gateway integration, automated GST invoicing, and order tracking.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-indigo-300">
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">MERN Stack</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Razorpay API</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col" data-category="realtime enterprise">
+          <div class="h-44 bg-gradient-to-br from-emerald-900/50 via-slate-900 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">FinTech Ledger</span>
+              <i class="fa-solid fa-wallet text-2xl text-emerald-400"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-white">FinVault Expense & Payroll Engine</h3>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Automated payroll calculation, tax compliance reporting, and real-time cashflow forecasting tool built for growing Indian SMEs.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-emerald-300">
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">TypeScript</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Node.js</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col" data-category="fullstack realtime">
+          <div class="h-44 bg-gradient-to-br from-amber-900/50 via-slate-900 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">SMTP & CRM</span>
+              <i class="fa-solid fa-envelopes-bulk text-2xl text-amber-400"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-white">MailPulse Automated Lead CRM</h3>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Instant lead capture system that routes customer inquiries straight to Gmail with automated acknowledgment receipts and analytics.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-amber-300">
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Nodemailer</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Express</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col" data-category="enterprise">
+          <div class="h-44 bg-gradient-to-br from-purple-900/50 via-slate-900 to-slate-950 p-6 flex flex-col justify-between border-b border-slate-800">
+            <div class="flex justify-between items-center">
+              <span class="px-3 py-1 rounded-full bg-purple-500/20 text-purple-300 text-xs font-bold">Healthcare Cloud</span>
+              <i class="fa-solid fa-hospital text-2xl text-purple-400"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-white">MediCare Clinic Appointment Suite</h3>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Smart doctor slot booking, digital e-prescriptions, patient history records, and automated email/SMS appointment reminders.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-purple-300">
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">React</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Node.js</span>
+              <span class="px-2.5 py-1 rounded bg-slate-900 border border-slate-800">Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & EXPERIENCE TIMELINE -->
+  <section id="experience" class="py-20 bg-slate-950/50 border-b border-slate-800/70">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">Career & Academic Journey</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Education & Professional Milestones</h2>
+      </div>
+
+      <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-cyan-500 before:via-blue-600 before:to-indigo-600">
+        <!-- Item 1 -->
+        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-cyan-500 text-slate-950 font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+            <i class="fa-solid fa-laptop-code text-xs"></i>
+          </div>
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold text-cyan-400">PRESENT</span>
+              <span class="text-xs text-slate-400">Full-Stack Engineer</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Full-Stack Web & Cloud Developer</h3>
+            <p class="text-sm text-slate-300 mt-2">Architecting end-to-end web applications, live APIs, and automated client communication systems using React, Node.js, and SQL/NoSQL databases.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-blue-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+            <i class="fa-solid fa-graduation-cap text-xs"></i>
+          </div>
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold text-blue-400">POSTGRADUATION</span>
+              <span class="text-xs text-slate-400">Master’s Degree</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Master of Computer Applications (MCA)</h3>
+            <p class="text-sm text-slate-300 mt-2">Specialized in Enterprise Web Development, Distributed Systems, Cloud Infrastructure, Software Engineering, and Advanced Database Design.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+          <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-indigo-500 text-white font-bold shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+            <i class="fa-solid fa-book-open text-xs"></i>
+          </div>
+          <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-2xl">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold text-indigo-400">UNDERGRADUATION</span>
+              <span class="text-xs text-slate-400">Bachelor’s Degree</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Bachelor of Computer Applications (BCA)</h3>
+            <p class="text-sm text-slate-300 mt-2">Built rock-solid programming skills in C, C++, Java, Python, Data Structures, Computer Networks, and Full-Stack Web Fundamentals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL SERVICES -->
+  <section id="services" class="py-20 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">What I Deliver</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Professional Development Services</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass-card p-8 rounded-3xl">
+          <i class="fa-solid fa-layer-group text-3xl text-cyan-400 mb-5"></i>
+          <h3 class="text-xl font-bold text-white mb-3">Custom Full-Stack Web Apps</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Complete responsive websites, admin dashboards, customer portals, and SaaS platforms built from scratch with clean, maintainable code.</p>
+        </div>
+
+        <div class="glass-card p-8 rounded-3xl">
+          <i class="fa-solid fa-plug-circle-bolt text-3xl text-blue-400 mb-5"></i>
+          <h3 class="text-xl font-bold text-white mb-3">API & Live Data Integration</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Real-time WebSocket dashboards, payment gateways (Razorpay/Stripe), automated Gmail/SMTP notifications, and third-party API connectors.</p>
+        </div>
+
+        <div class="glass-card p-8 rounded-3xl">
+          <i class="fa-solid fa-shield-halved text-3xl text-indigo-400 mb-5"></i>
+          <h3 class="text-xl font-bold text-white mb-3">Database & Cloud Deployment</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">High-speed SQL/NoSQL schema optimization, security hardening, SSL setup, and zero-downtime cloud hosting deployment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & DIRECT GMAIL DELIVERY SECTION -->
+  <section id="contact" class="py-20 bg-gradient-to-b from-slate-950/60 to-[#060913]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-cyan-400 font-bold text-xs uppercase tracking-widest">Direct Communication</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Send a Message Directly to My Gmail</h2>
+        <p class="text-slate-400 mt-3">
+          Fill out the form below to send an inquiry straight to <strong>Gaurav Kumar’s Gmail</strong> via our Node.js SMTP backend or instant Gmail compose relay.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- Contact Info & Live Editor Card -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="glass-card rounded-3xl p-7 space-y-6">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-bold text-white">Gaurav Kumar Contact</h3>
+              <button id="toggle-edit-contact" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 text-xs font-bold transition">
+                <i class="fa-solid fa-pen-to-square mr-1"></i> Edit My Info
+              </button>
+            </div>
+
+            <!-- Inline Editor (Hidden by default) -->
+            <div id="contact-editor-box" class="hidden bg-slate-950/90 border border-cyan-500/30 rounded-2xl p-4 space-y-3">
+              <div class="text-xs font-bold text-cyan-400 uppercase">Update Your Live Contact Info</div>
+              <div>
+                <label class="text-xs text-slate-400 block mb-1">Your Gmail Address</label>
+                <input id="edit-email-input" type="email" value="gauravk07411@gmail.com" class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-cyan-400" />
+              </div>
+              <div>
+                <label class="text-xs text-slate-400 block mb-1">Your Contact Number</label>
+                <input id="edit-phone-input" type="tel" value="+91 9568470794" class="w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-cyan-400" />
+              </div>
+              <button id="save-contact-info" class="w-full py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs">
+                Save & Apply Across Website
+              </button>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/70 border border-slate-800">
+                <div class="w-11 h-11 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="overflow-hidden">
+                  <div class="text-xs text-slate-400 font-semibold uppercase">Official Gmail</div>
+                  <a id="card-email-link" href="mailto:gauravk07411@gmail.com" class="text-base font-bold text-white hover:text-cyan-400 break-all">
+                    gauravk07411@gmail.com
+                  </a>
+                  <p class="text-xs text-emerald-400 mt-0.5">Direct Inbox Delivery Active</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/70 border border-slate-800">
+                <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="overflow-hidden">
+                  <div class="text-xs text-slate-400 font-semibold uppercase">Contact Number</div>
+                  <a id="card-phone-link" href="tel:+919568470794" class="text-base font-bold text-white hover:text-emerald-400 break-all">
+                    +91 9568470794
+                  </a>
+                  <p class="text-xs text-cyan-400 mt-0.5">Call & WhatsApp Available</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/70 border border-slate-800">
+                <div class="w-11 h-11 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-share-nodes"></i>
+                </div>
+                <div class="w-full">
+                  <div class="text-xs text-slate-400 font-semibold uppercase mb-2">Connect on Social Media</div>
+                  <div class="flex flex-wrap gap-2">
+                    <a href="https://www.linkedin.com/in/gaurav-kumar-944877282" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-sky-400 text-xs font-bold text-sky-400 transition">
+                      <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/gaurav7411" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-white text-xs font-bold text-slate-200 transition">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://www.instagram.com/gaurav__7411" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-pink-400 text-xs font-bold text-pink-400 transition">
+                      <i class="fa-brands fa-instagram"></i> Instagram
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-slate-950/70 border border-slate-800">
+                <div class="w-11 h-11 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400 font-semibold uppercase">Academic Credentials</div>
+                  <div class="text-base font-bold text-white">Gaurav Kumar (BCA, MCA)</div>
+                  <p class="text-xs text-slate-400 mt-0.5">Full-Stack Software Engineer • India</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- One-Click Gmail Buttons -->
+            <div class="pt-2 space-y-2.5">
+              <a id="direct-gmail-web-btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=gauravk07411@gmail.com&su=Project%20Inquiry%20for%20Gaurav%20Kumar" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-red-500/15 hover:bg-red-500/25 border border-red-500/40 text-red-300 font-bold text-sm flex items-center justify-center gap-2 transition">
+                <i class="fa-brands fa-google"></i> Compose Directly in Gmail Web
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Direct-to-Gmail Form -->
+        <div class="lg:col-span-7">
+          <form id="gmail-contact-form" class="glass-card rounded-3xl p-8 space-y-5 border border-cyan-500/20">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+              <div>
+                <h3 class="text-xl font-bold text-white">Send Instant Message to Gmail</h3>
+                <p class="text-xs text-slate-400 mt-0.5">Dispatches via Express `/api/contact` SMTP + Gmail fallback</p>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-mono font-bold">POST /api/contact</span>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase text-slate-300 mb-2">Your Full Name *</label>
+                <input type="text" id="sender-name" required placeholder="e.g. Gxxxxx Kxxxxx" class="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-slate-800 text-white text-sm focus:outline-none focus:border-cyan-400" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase text-slate-300 mb-2">Your Email Address *</label>
+                <input type="email" id="sender-email" required placeholder="e.g. gxxxxxxx@gamil.com" class="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-slate-800 text-white text-sm focus:outline-none focus:border-cyan-400" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold uppercase text-slate-300 mb-2">Your Phone Number</label>
+                <input type="tel" id="sender-phone" placeholder="e.g. +91 98XXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-slate-800 text-white text-sm focus:outline-none focus:border-cyan-400" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase text-slate-300 mb-2">Subject *</label>
+                <select id="sender-subject" class="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-slate-800 text-white text-sm focus:outline-none focus:border-cyan-400">
+                  <option value="Full-Stack Web Development Project">Full-Stack Web Development Project</option>
+                  <option value="Job / Hiring Opportunity (BCA/MCA)">Job / Hiring Opportunity (BCA/MCA)</option>
+                  <option value="Freelance Consultation">Freelance Consultation</option>
+                  <option value="API / Backend Integration">API / Backend Integration</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-slate-300 mb-2">Your Message *</label>
+              <textarea id="sender-message" rows="5" required placeholder="Write your project requirements, timeline, or hiring details for Gaurav Kumar..." class="w-full px-4 py-3 rounded-xl bg-slate-950/90 border border-slate-800 text-white text-sm focus:outline-none focus:border-cyan-400"></textarea>
+            </div>
+
+            <button type="submit" id="submit-mail-btn" class="w-full py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 text-white font-extrabold text-sm shadow-xl shadow-cyan-500/20 transition flex items-center justify-center gap-2.5">
+              <i class="fa-solid fa-paper-plane"></i> Send Message to Gaurav’s Gmail Now
+            </button>
+
+            <!-- Status Banner -->
+            <div id="form-status-banner" class="hidden p-4 rounded-2xl text-sm font-medium"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER WITH GK LOGO -->
+  <footer class="bg-slate-950 border-t border-slate-800/80 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-xl overflow-hidden flex items-center justify-center bg-slate-900 border border-slate-800 p-1">
+          <img src="gk-logo.png" alt="Gaurav Kumar Logo" class="w-full h-full object-contain" />
+        </div>
+        <div>
+          <div class="font-bold text-white">Gaurav Kumar — Full-Stack Developer</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a id="social-linkedin-footer" href="https://www.linkedin.com/in/gaurav-kumar-944877282" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-sky-400 text-sky-400 flex items-center justify-center text-base transition">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a id="social-github-footer" href="https://github.com/gaurav7411" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-white text-slate-200 flex items-center justify-center text-base transition">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a id="social-instagram-footer" href="https://www.instagram.com/gaurav__7411" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:border-pink-400 text-pink-400 flex items-center justify-center text-base transition">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+
+      <div class="text-xs text-slate-400 text-center md:text-right">
+        <div>© 2026 Gaurav Kumar (GK). All Rights Reserved.</div>
+        <!-- <div class="text-cyan-400 mt-1 flex flex-wrap items-center justify-center md:justify-end gap-2" id="footer-contact-summary">
+          <a href="mailto:gauravk07411@gmail.com" class="hover:underline">gauravk07411@gmail.com</a>
+          <span class="text-slate-600">•</span>
+          <a href="tel:+919568470794" class="hover:underline text-emerald-400">+91 9568470794</a>
+        </div> -->
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

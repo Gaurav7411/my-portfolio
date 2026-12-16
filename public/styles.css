@@ -1,0 +1,201 @@
+/* Custom Scrollbar & Smooth Animations for Gaurav Kumar Portfolio */
+:root {
+  --bg-primary: #060913;
+  --bg-secondary: #0d1324;
+  --accent-cyan: #06b6d4;
+  --accent-blue: #3b82f6;
+  --accent-indigo: #6366f1;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: #f8fafc;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060913;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #06b6d4, #3b82f6);
+  border-radius: 9999px;
+}
+
+.glass-card {
+  background: rgba(15, 23, 42, 0.68);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-card:hover {
+  border-color: rgba(6, 182, 212, 0.45);
+  box-shadow: 0 12px 36px -10px rgba(6, 182, 212, 0.18);
+}
+
+.hero-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.85; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+
+.gk-logo-glow {
+  animation: pulseGlow 4s infinite ease-in-out;
+}
+
+
+/* ================= LIGHT MODE OVERRIDES ================= */
+html.light {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.light body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+html.light header,
+html.light .bg-\[\#060913\]\/85 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: #e2e8f0 !important;
+}
+
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/70,
+html.light .bg-slate-950\/60,
+html.light .bg-slate-950\/50,
+html.light .bg-slate-950,
+html.light .bg-gradient-to-b.from-slate-950\/60.to-\[\#060913\] {
+  background: #f1f5f9 !important;
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light footer.bg-slate-950 {
+  background-color: #e2e8f0 !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light .bg-slate-900,
+html.light .bg-slate-900\/90 {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light .glass-card {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border: 1px solid rgba(148, 163, 184, 0.35) !important;
+  box-shadow: 0 10px 28px -8px rgba(15, 23, 42, 0.08);
+}
+
+html.light .glass-card:hover {
+  border-color: rgba(6, 182, 212, 0.65) !important;
+  box-shadow: 0 14px 34px -8px rgba(6, 182, 212, 0.2);
+}
+
+html.light .text-white,
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-400 {
+  color: #475569 !important;
+}
+
+html.light .border-slate-800,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/70,
+html.light .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+
+html.light .text-cyan-300,
+html.light .text-cyan-400 {
+  color: #0284c7 !important;
+}
+
+html.light .text-indigo-300,
+html.light .text-indigo-400 {
+  color: #4f46e5 !important;
+}
+
+html.light .text-emerald-400 {
+  color: #059669 !important;
+}
+
+html.light .bg-gradient-to-r.from-white.via-cyan-100.to-cyan-400 {
+  background-image: linear-gradient(to right, #0f172a, #0369a1, #0284c7) !important;
+}
+
+html.light .project-card > div:first-child {
+  background: linear-gradient(135deg, #e0f2fe, #eef2ff) !important;
+}
+
+html.light input,
+html.light select,
+html.light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.light #live-terminal-logs {
+  background-color: #0f172a !important;
+  color: #e2e8f0 !important;
+}
+
+html.light #live-terminal-logs .text-cyan-300,
+html.light #live-terminal-logs .text-cyan-400 {
+  color: #22d3ee !important;
+}
+
+html.light #live-terminal-logs .text-emerald-400 {
+  color: #34d399 !important;
+}
+
+html.light #submit-mail-btn,
+html.light .bg-cyan-500.text-slate-950 {
+  color: #ffffff !important;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+/* Continuous Hero Typing Cursor */
+@keyframes blinkCursor {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.hero-typing-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  font-weight: 400;
+  color: #22d3ee;
+  animation: blinkCursor 0.8s infinite;
+}
+
+html.light .hero-typing-cursor {
+  color: #0284c7;
+}

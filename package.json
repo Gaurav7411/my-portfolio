@@ -1,0 +1,28 @@
+{
+  "name": "gaurav-kumar-fullstack-portfolio",
+  "version": "1.0.0",
+  "description": "Full-Stack Portfolio Website for Gaurav Kumar (BCA & MCA) with Live Telemetry and Real Gmail SMTP Integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "Gaurav Kumar",
+    "Portfolio",
+    "BCA",
+    "MCA",
+    "Full-Stack",
+    "Node.js",
+    "Express",
+    "Nodemailer"
+  ],
+  "author": "Gaurav Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.13"
+  }
+}
